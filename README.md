@@ -104,4 +104,3 @@ dg repo status
 ## Scope
 
 ShortGit intentionally does not implement Git, shadow the `git` executable, manage credentials, create GitHub repositories, wrap commit/status commands, run arbitrary bootstrap scripts, or provide a plugin system.
-
